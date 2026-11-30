@@ -45,7 +45,7 @@ def main(force=False):
         return
 
     title = lesson.get("title", "La conversación de hoy").replace('"', "'").replace("\\", "")
-    choice = dialog("Español en Miami ☕", f"¡Buenos días! Today's conversation is ready:\\n\\n«{title}»\\n\\n¿Dale?")
+    choice = dialog("Español del día: Miami ☕", f"¡Buenos días! Today's conversation is ready:\\n\\n«{title}»\\n\\n¿Dale?")
     if choice == "open":
         subprocess.run(["open", f"http://localhost:{cfg['port']}"])
     elif choice == "dismiss":

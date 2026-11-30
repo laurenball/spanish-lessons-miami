@@ -1,5 +1,5 @@
 #!/bin/bash
-# Español en Miami: one-time setup. Run it from this folder:   ./setup.sh   (or: bash setup.sh)
+# Español del día: Miami: one-time setup. Run it from this folder:   ./setup.sh   (or: bash setup.sh)
 # It checks everything the app needs, offers to install what's missing (it asks first), starts the
 # background jobs and opens the lesson page. Safe to run again at any time.
 set -euo pipefail
@@ -21,7 +21,7 @@ EOF
 }
 
 [ "$(uname)" = Darwin ] || { echo "Sorry, this app is for Macs only (it uses macOS reminders and background jobs)."; exit 1; }
-echo "Setting up Español en Miami. This takes a few minutes the first time."
+echo "Setting up Español del día: Miami. This takes a few minutes the first time."
 
 # ------------------------------------------------------------ Homebrew (installs Python and the voice)
 for b in /opt/homebrew/bin/brew /usr/local/bin/brew; do [ -x "$b" ] && eval "$("$b" shellenv)" && break; done

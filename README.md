@@ -1,12 +1,12 @@
-# Español en Miami
+# Español del día: Miami
 
 A short daily Spanish conversation for a **beginner who has just moved to Miami**. Instead of textbook Spanish
 or one country's dialect, it teaches the Spanish you'll actually hear around you, and the people and
 cultures behind it: Cuban, Venezuelan, Colombian, Nicaraguan, Puerto Rican, Dominican and more, plus the
 Spanglish everyone uses.
 
-It's a sister app of [Español del día](https://github.com/laurenball/spanish-lessons) (Buenos Aires Spanish)
-and [Chinese lessons](https://github.com/laurenball/chinese-lessons).
+It's the Miami edition of [Español del día](https://github.com/laurenball/spanish-lessons), which teaches Buenos Aires
+Spanish. There's also [Chinese lessons](https://github.com/laurenball/chinese-lessons).
 
 ## The story
 
@@ -69,8 +69,8 @@ You need:
 Open **Terminal** (press ⌘-Space, type *Terminal*, press Return), then paste these two lines and press Return:
 
 ```sh
-git clone https://github.com/laurenball/miami-spanish-lessons.git ~/miami-spanish-lessons
-~/miami-spanish-lessons/setup.sh
+git clone https://github.com/laurenball/spanish-lessons-miami.git ~/spanish-lessons-miami
+~/spanish-lessons-miami/setup.sh
 ```
 
 (If your Mac asks to install the *command line developer tools*, say yes, then paste the lines again.)
@@ -82,7 +82,7 @@ being written. Bookmark it: **http://localhost:8645**
 
 You can run `setup.sh` again at any time; it only does what's still needed.
 
-**To stop it**, run `~/miami-spanish-lessons/uninstall.sh`. Your words and lessons stay in the `data` folder.
+**To stop it**, run `~/spanish-lessons-miami/uninstall.sh`. Your words and lessons stay in the `data` folder.
 
 ## Settings
 

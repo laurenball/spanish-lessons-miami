@@ -1,4 +1,4 @@
-#!/bin/zsh
+#!/bin/bash
 # Installs two background jobs (launchd):
 #   com.miami.server — keeps the lesson page running at http://localhost:8645
 #   com.miami.check  — every 30 min: makes today's lesson, shows the reminder
