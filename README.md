@@ -8,6 +8,32 @@ Spanglish everyone uses.
 It's the Miami edition of [Español del día](https://github.com/laurenball/spanish-lessons), which teaches Buenos Aires
 Spanish. There's also [Chinese lessons](https://github.com/laurenball/chinese-lessons).
 
+## Install it
+
+You need a Mac and a Claude subscription (Pro or Max). The installer takes care of everything else, and asks
+before installing anything. Setup takes about 10 minutes.
+
+1. Open **Terminal** (⌘ Space, then type *Terminal*).
+2. Paste this line and press Return:
+
+   ```
+   curl -fsSL https://raw.githubusercontent.com/laurenball/spanish-lessons-miami/main/get.sh | bash
+   ```
+
+3. Follow the prompts. Depending on what's already on your Mac, the installer may:
+   - ask for your Mac password, to install Homebrew. The password isn't shown as you type it.
+   - open your browser so you can log in to Claude.
+   - offer to download Kokoro (about 1.5 GB), a free, open-source voice model that runs on your Mac. It sounds
+     more natural than the Mac's built-in voices, though it still isn't perfect. It's recommended, but you can
+     skip it and use the Mac's voices instead, and add it later by running the installer again.
+4. When it's done, your lesson page opens at **http://localhost:8645**. The first lesson takes a minute or two
+   to write.
+
+After that, a reminder offers each day's lesson at 7:00.
+
+To update, or to retry if something went wrong, run the same line again; your progress is kept. To uninstall,
+run `~/spanish-lessons-miami/uninstall.sh`.
+
 ## The story
 
 Sam has just moved from Atlanta to an apartment in Little Havana and is a beginner like you. The others
@@ -58,32 +84,6 @@ worse than one that's a bit easy.
 - **Two "too hard" ratings** in five lessons step back down.
 - The current level is shown next to the date.
 
-## Install it
-
-You need:
-
-- **A Mac.**
-- **A Claude subscription** (Pro or Max). The lessons are written by Claude using your subscription, so there's
-  nothing extra to pay.
-
-Open **Terminal** (press ⌘-Space, type *Terminal*, press Return), then paste these two lines and press Return:
-
-```sh
-git clone https://github.com/laurenball/spanish-lessons-miami.git ~/spanish-lessons-miami
-~/spanish-lessons-miami/setup.sh
-```
-
-(If your Mac asks to install the *command line developer tools*, say yes, then paste the lines again.)
-
-The setup checks everything and **asks before installing** anything that's missing: Homebrew (the standard way
-to install tools on a Mac), Python, Claude Code (and logs you in to Claude in your browser) and the voices
-(about 1.5 GB, so give it a few minutes). Then it opens your lesson page, where the first conversation is
-being written. Bookmark it: **http://localhost:8645**
-
-You can run `setup.sh` again at any time; it only does what's still needed.
-
-**To stop it**, run `~/spanish-lessons-miami/uninstall.sh`. Your words and lessons stay in the `data` folder.
-
 ## Settings
 
 Create `config.json` in the folder to change anything (see `config.example.json`):
@@ -94,9 +94,9 @@ Create `config.json` in the folder to change anything (see `config.example.json`
 
 - `morning_hour` / `quiet_hour`: when reminders may appear. `snooze_minutes`: how long **Más tarde** waits.
 - `start_level`: where the level starts, e.g. `"A2"` if you already know some Spanish.
-- `voice`: `"kokoro"` (natural voices, runs on your Mac), `"mac"` (the Mac's own voices) or `"none"`.
+- `voice`: `"kokoro"` (the Kokoro voices), `"mac"` (the Mac's own voices) or `"none"`.
 
-Then run `./setup.sh` again.
+Then run the installer again (`~/spanish-lessons-miami/setup.sh`) for the change to take effect.
 
 ## How it works
 
@@ -115,6 +115,7 @@ offline. Your words, progress and lessons stay on your Mac, in `data/`.
 | `app/check.py` | The half-hourly check: writes the morning lesson and shows the reminder |
 | `app/static/index.html` | The whole page, in one file |
 | `tts/speak.py` | Turns lines into audio with Kokoro |
+| `get.sh` | The one-line install: downloads or updates the app, then runs `setup.sh` |
 | `setup.sh`, `install.sh`, `uninstall.sh` | Setup, and turning the background jobs on and off |
 
 Tests: `python3 -m unittest discover -s tests -v`
