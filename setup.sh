@@ -7,7 +7,7 @@ set -euo pipefail
 APP_NAME="Español del día: Miami"
 KOKORO_LANG=e              # Kokoro language code (e = Spanish, z = Mandarin)
 KOKORO_WARM_VOICE=ef_dora  # one voice to download up front
-TTS_SETUP_FLAGS=()         # e.g. (--chinese)
+TTS_SETUP_FLAGS=()  # extra flags for tts/setup.sh, e.g. (--chinese)
 
 DIR="$(cd "$(dirname "$0")" && pwd)"
 cd "$DIR"
