@@ -180,12 +180,11 @@ function renderLesson() {
         <button class="btn ${S.showNeutral ? 'on' : ''}" id="tN">Neutral</button>
         <button class="btn ${S.showEN ? 'on' : ''}" id="tE">English</button>
       </div>
-      <p class="hint" style="margin:12px 0 0">Tocá una palabra que no conocés para marcarla. Seleccioná varias para preguntar por una frase entera.</p>
+      <p class="hint" style="margin:12px 0 0">Tap <b>EN</b> on a line for its English, or a word you don't know to mark it and see its meaning. Select several words to ask about a whole phrase. <span style="text-decoration:underline dotted var(--local);text-decoration-thickness:2px;text-underline-offset:4px">Dotted words</span> are local (Cuban, Venezuelan, Spanglish…): tap one to see who says it. <b>Neutral</b> shows the standard Spanish.</p>
     </div>
-    <p class="hint" style="margin:-4px 4px 12px">Tap <b>EN</b> on a line for its English, or a word you don't know to mark it and see its meaning. Select several words to ask about a whole phrase. <span style="text-decoration:underline dotted var(--local);text-decoration-thickness:2px;text-underline-offset:4px">Dotted words</span> are local (Cuban, Venezuelan, Spanglish…): tap one to see who says it. <b>Neutral</b> shows the standard Spanish.</p>
     <div class="card" id="dialogue">${L.lines.map((l, i) => lineHTML(l, i, lunfTerms)).join('')}</div>
     ${L.jerga_del_dia?.length ? `<div class="card"><h2>Jerga del día</h2>${L.jerga_del_dia.map(x => `
-      <div class="lunf"><div class="t">${esc(x.term)} <span class="tag lunfardo">${esc(x.rudeness?.split(/[ —-]/)[0] || '')}</span>${x.from ? `<span class="tag regional">${esc(x.from)}</span>` : ''}</div>
+      <div class="lunf"><div class="t">${esc(x.term)} <span class="tag lunfardo">${esc(x.rudeness?.split(/[ :—-]/)[0] || '')}</span>${x.from ? `<span class="tag regional">${esc(x.from)}</span>` : ''}</div>
       <div>${esc(x.meaning)}</div><div class="hint">${esc(x.origin)}</div>
       <div style="font-style:italic;margin-top:4px">«${esc(x.example)}»</div>${x.example_en ? `<div class="hint">${esc(x.example_en)}</div>` : ''}<div class="hint">${esc(x.rudeness)}</div></div>`).join('')}</div>` : ''}
     ${L.cultura ? `<div class="card"><h2>Cultura · ${esc(L.cultura.title)}</h2><div style="white-space:pre-line">${esc(L.cultura.body)}</div></div>` : ''}

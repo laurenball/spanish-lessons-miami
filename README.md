@@ -76,59 +76,130 @@ can also just open the bookmark.
 
 ---
 
-## The story
-
-Sam has just moved from Atlanta to an apartment in Little Havana and is a beginner like you. The others
-slow down for Sam and gently correct.
-
-| | Who | What you learn from them |
-|---|---|---|
-| **Yeni** | Cuban-American from Hialeah, works the ventanita of a café on Calle Ocho | *¿qué bolá?*, *asere*, *mijo*, *guagua*, cafecito culture, Spanglish |
-| **Andrés** | Venezuelan from Maracaibo, lives in Doral, Sam's coworker | *chamo*, *pana*, *chévere*, arepas, hallacas |
-| **Doña Marta** | Colombian (paisa) from Medellín, the neighbour across the hall | polite *usted*, *qué pena con usted*, *pues*, buñuelos, pandebono |
-| *Now and then* | Don Rafa (Cuban, Domino Park), Lissette (Puerto Rican), Óscar (Nicaraguan, uses *vos*), Ramón (Dominican barber), a Haitian neighbour | the rest of Miami |
-
-Scenes are everyday Miami: ordering at the ventanita, Sedano's and Publix, the Metrorail, the beach, the heat
-and the hurricanes, parking, the DMV, Noche Buena, the Heat and the Marlins.
-
 ## A lesson
 
-- **The conversation**, a minute or two long. Tap **EN** on any line for its English (or **English** for
-  all of them). 🔊 plays a line or the whole scene, each character in their own voice.
-- Each line says **where it's from** (cubano, venezolano, spanglish…). Local words have a dotted underline,
-  and **Neutral** shows the standard Spanish, so you see *¿Qué bolá?* next to *¿Qué tal?*.
-- **Tap a word** you don't know to mark it and see what it means in that sentence, and who says it. Select
-  several words to ask about a phrase.
-- **Jerga del día**: one slang word from the scene, with who uses it, where it comes from, an example and
-  how rude it is.
-- **Cultura**: a few sentences on the culture behind the scene (the 3:05 cafecito, arepas, Noche Buena,
-  dominoes, quinceañeras…), with one phrase to use.
-- A short **grammar** note, two questions, and a tiny **writing** task, corrected with explanations and
-  how a friend in Miami would say it.
-- Words you mark come back in later conversations until you mark them **Learned** in *Mis palabras*, which
-  also exports to Anki.
-- At the end, **rate the lesson**: 😓 too hard, 👍 just right or 😴 too easy.
+### The conversation
 
-From 7:00 each morning a reminder offers the day's lesson: **¡Dale!** opens it, **Más tarde** asks again in
-2 hours, **Hoy no** skips today. **☕ Otra conversación** makes another one whenever you want.
+Each lesson is a short scene from an ongoing story. Sam has just moved from Atlanta to Little Havana and is
+a beginner like you; the others slow down and gently correct. Yeni, who works the ventanita (walk-up coffee
+window) of a Cuban café on Calle Ocho, grew up in Hialeah and speaks Cuban Spanish with a little Spanglish.
+Andrés, Sam's coworker, is from Venezuela and lives in Doral. Doña Marta, the neighbour across the hall, is
+from Medellín and speaks the polite, warm Spanish of Colombia's paisas. Now and then others drop in: Don Rafa
+at Domino Park, Lissette from Puerto Rico, Óscar from Nicaragua, Ramón the Dominican barber. The story
+carries on from day to day, with scenes from everyday life in Miami.
 
-### The level moves with you, slowly
+<img src="docs/screenshots/lesson.png" width="720" alt="The top of a lesson: date, title, scene, buttons, and the first lines of dialogue labelled cubano and spanglish, with an English translation and a marked phrase">
 
-It starts at the very beginning (A1) and climbs A1 → A1+ → A2 → A2+ → B1 → B1+ → B2, with longer
-conversations and new grammar at each step. It's deliberately slow, because a lesson that's too hard is
-worse than one that's a bit easy.
+- 🔊 Every line can be played aloud, or the whole conversation at once, each character in their own voice.
+- Tap **EN** on a line for its translation, or **English** to show them all.
+- Each line says where its Spanish comes from (cubano, venezolano, spanglish…). Local words have a dotted
+  underline, and **Neutral** shows the standard Spanish, so you can see *¿Qué bolá?* and *¿Qué tal?* side by
+  side.
 
-- **Your ratings are the main signal.** In the first 3 weeks, two "too easy" out of three lessons moves up
-  a step, and one "too hard" moves down straight away, so it finds your level quickly.
-- **After that, a step up takes months:** at least 2 months (more at higher levels) and 30 lessons at the
-  level, with few words marked, quiz answers mostly right, few writing corrections and no "too hard"
-  ratings. Lessons you skim through don't count.
-- **Two "too hard" ratings** in five lessons step back down.
-- The current level is shown next to the date.
+### Tap a word or select a phrase
+
+Click any word you don't know and it's highlighted and explained in the context of that sentence, with who
+says it (Cuban, Venezuelan, Spanglish…) and the standard word if it's a local one. Select several words to
+ask about a whole phrase. Everything you mark is saved, and comes back in later lessons until you mark it as
+learned.
+
+<img src="docs/screenshots/word.png" width="640" alt="'¿Qué bolá?' marked, with a popup: cubano, what's up?, stress the last syllable, standard ¿Qué tal?">
+
+### Jerga del día
+
+One slang word from the dialogue: what it means, who uses it, where it came from, another example, and how
+informal it is, so you know when you can use it.
+
+<img src="docs/screenshots/jerga.png" width="720" alt="Jerga del día: '¿Qué bolá?', informal, used by Cubans and now lots of Miami, with its origin, an example and when it's fine to use">
+
+### Cultura
+
+A few sentences on the culture behind the scene, from the 3:05 cafecito to arepas, Noche Buena and
+quinceañeras, moving between Miami's communities, with a phrase to try.
+
+<img src="docs/screenshots/cultura.png" width="720" alt="Cultura: la ventanita y el cafecito, about Cuban coffee windows, colada and the 3:05 coffee break">
+
+### Grammar and questions
+
+A short grammar note about a structure from the conversation, and two questions to check you followed it.
+
+<img src="docs/screenshots/grammar-questions.png" width="720" alt="A grammar note on 'quiero' for ordering, followed by two comprehension questions">
+
+### Writing
+
+A small writing task tied to the story, usually replying to one of the characters. It's corrected with short
+explanations of each change, and shows how a friend in Miami would say the same thing.
+
+<img src="docs/screenshots/writing.png" width="720" alt="A writing task: greet Yeni at the ventanita and order, with word hints">
+
+### Your words, and the level
+
+*Mis palabras* lists everything you've marked, with the sentence you found it in, and exports to Anki.
+Words you're practising are worked back into new lessons after 1, 2, 4, 7, 14 and 30 days.
+
+Levels run from A1 to B2. At the end of each lesson you can rate it: 😓 too hard, 👍 just right or 😴 too
+easy. In the first few weeks your ratings quickly find the right level. After that it moves up slowly, over
+months, once your ratings, marked words, answers and writing all show you're ready, and steps back down if
+lessons get too hard. The current level is shown next to the date.
+
+<img src="docs/screenshots/finish.png" width="720" alt="The end of a lesson: words marked, questions, writing, the too hard / just right / too easy rating, and buttons for Terminé and Otra conversación">
+
+From 7:00 each morning a reminder asks whether you want to open the lesson now (**¡Dale!**), later (**Más
+tarde**, it asks again in two hours) or not today (**Hoy no**). **☕ Otra conversación** writes another
+lesson whenever you want one.
+
+---
+
+## How it works
+
+```mermaid
+flowchart LR
+  J["launchd, every 30 min<br/>check.py"] -->|"morning, no lesson yet"| G["core.generate()"]
+  G -->|"prompt: story so far, words due for review,<br/>level, what's been taught"| C["claude -p<br/>(no tools)"]
+  C -->|"lesson as JSON"| G
+  G -->|"each line"| T["tts/speak.py<br/>(Kokoro, local)"]
+  T -->|"one WAV per line"| D[("data/<br/>SQLite + lessons + audio")]
+  G --> D
+  J -->|"reminder dialog"| U(("you"))
+  U -->|"browser"| S["server.py<br/>localhost:8645"]
+  S --> D
+  S -->|"explain a word, check writing"| C
+```
+
+- **Lessons are structured data.** Claude returns one JSON object per lesson: the lines (with where each
+  comes from, neutral rewrites and translations), a glossary, the slang of the day, a culture note, a grammar
+  note, questions, a writing task and an updated story summary. The app records which slang, culture and
+  grammar topics have been taught, so the next lesson picks new ones.
+- **Spaced review from your clicks.** A marked word is due again after 1, 2, 4, 7, 14 and then 30 days,
+  and is worked into a new scene each time, until you mark it learned.
+- **A level that moves.** `LEVELS` in `app/core.py` is the ladder and `update_level()` the rules for moving
+  along it; the last rating and the share of words marked recently also fine-tune each lesson.
+- **A continuing story.** Each lesson rewrites a short running summary, which keeps the characters and plot
+  consistent without sending old lessons back to Claude.
+- **Small and local.** The app uses only the Python standard library and a single HTML page. Your words,
+  progress, lessons and audio are in `data/` on your Mac. Only the lesson requests go to Claude.
+- **Claude runs with no tools**, so it can only return text and can't read or change your files. It always
+  uses the Claude subscription Claude Code is logged in with: the app removes any API key before calling it,
+  so it never falls back to pay-per-use billing.
+- **Audio is made with the lesson**, before it appears, so it's ready when you open it. Any line without
+  audio falls back to the Mac's voice.
+
+| File | What it does |
+|---|---|
+| `app/core.py` | The characters, setting and language rules (`LESSON_SYSTEM`), the lesson shape, review spacing, the level ladder, audio |
+| `app/server.py` | The local web server: the lesson, marking words, explanations, writing feedback, audio files |
+| `app/check.py` | The half-hourly background check: writes the morning lesson and shows the reminder |
+| `app/static/index.html` | The whole page, in one file |
+| `tts/speak.py` | Turns lines into audio with Kokoro |
+| `get.sh` | The one-line install: downloads or updates the app, then runs `setup.sh` |
+| `setup.sh`, `install.sh`, `uninstall.sh` | Setup, and turning the background jobs on and off |
+
+Tests: `python3 -m unittest discover -s tests -v`
 
 ## Settings
 
-Create `config.json` in the folder to change anything (see `config.example.json`):
+Create `config.json` in the app's folder to change anything (see `config.example.json`), then run the
+installer again (`~/spanish-lessons-miami/setup.sh`):
 
 ```json
 { "morning_hour": 7, "quiet_hour": 22, "snooze_minutes": 120, "start_level": "A1", "voice": "kokoro" }
@@ -137,30 +208,6 @@ Create `config.json` in the folder to change anything (see `config.example.json`
 - `morning_hour` / `quiet_hour`: when reminders may appear. `snooze_minutes`: how long **Más tarde** waits.
 - `start_level`: where the level starts, e.g. `"A2"` if you already know some Spanish.
 - `voice`: `"kokoro"` (the Kokoro voices), `"mac"` (the Mac's own voices) or `"none"`.
-
-Then run the installer again (`~/spanish-lessons-miami/setup.sh`) for the change to take effect.
-
-## How it works
-
-Every half hour a small background job checks whether today's lesson exists; from the morning hour it asks
-Claude to write one (as structured data: lines, translations, glossary, slang, culture note, grammar,
-questions, writing task) and shows the reminder. Claude Code runs with no tools, so it can only return text
-and can't read or change your files. It always uses the Claude subscription you logged in with: the app
-removes any API key before calling it, so it never falls back to pay-per-use billing. The voices come from
-[Kokoro](https://huggingface.co/hexgrad/Kokoro-82M), an open-source model (Apache 2.0) that runs on your Mac,
-offline. Your words, progress and lessons stay on your Mac, in `data/`.
-
-| File | What it does |
-|---|---|
-| `app/core.py` | The characters, setting and language rules (`LESSON_SYSTEM`), the lesson shape, review spacing, the level ladder (`LEVELS`, `update_level()`), audio |
-| `app/server.py` | The local web page and what it asks for: lessons, word explanations, writing feedback, audio |
-| `app/check.py` | The half-hourly check: writes the morning lesson and shows the reminder |
-| `app/static/index.html` | The whole page, in one file |
-| `tts/speak.py` | Turns lines into audio with Kokoro |
-| `get.sh` | The one-line install: downloads or updates the app, then runs `setup.sh` |
-| `setup.sh`, `install.sh`, `uninstall.sh` | Setup, and turning the background jobs on and off |
-
-Tests: `python3 -m unittest discover -s tests -v`
 
 ## Licence
 
