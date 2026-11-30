@@ -1,4 +1,4 @@
-# Español del día: Miami
+# Español del día: Miami Edition
 
 This is a small project I built to help with learning a new language. It gives you a new lesson every day,
 using conversation to teach you the language in the context of how it is actually used, as well as key
