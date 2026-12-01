@@ -17,8 +17,10 @@ reading at. A local, open-source voice model reads every line aloud, and the les
 page on your own computer. Your words and progress stay on your Mac.
 
 It's the Miami edition of [Español del día](https://github.com/laurenball/spanish-lessons), which teaches
-Buenos Aires Spanish. I've also built [Chinese lessons](https://github.com/laurenball/chinese-lessons) for a
-beginner learning Mandarin.
+Buenos Aires Spanish. There's also a [New York edition](https://github.com/laurenball/spanish-lessons-nyc) for
+intermediate learners. I've also built [Chinese lessons](https://github.com/laurenball/chinese-lessons) for a
+beginner learning Mandarin, and [Português do dia](https://github.com/laurenball/portugues-lecciones) for a Spanish
+speaker learning Brazilian Portuguese.
 
 ---
 
